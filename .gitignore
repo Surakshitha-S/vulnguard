@@ -1,0 +1,19 @@
+﻿# Binaries
+/bin/
+vulnguard.exe
+
+# Modules
+/vendor/
+
+# OS (Windows)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.log
+
+# Temp
+%TEMP%/*
+# VulnGuard Specific
+*.db
+report*.json
+/tmp/

@@ -1,0 +1,8 @@
+﻿log:
+  level: info
+
+ai:
+  openai_key: "your-openai-api-key-here"  # Add your key
+
+db:
+  path: vulns.db
